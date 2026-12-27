@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Why are soap bubbles colorful?</title>
+  <style>
+    body {
+      margin: 0;
+      background: #f7f6f1;
+      color: #18212b;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+    }
+
+    header {
+      padding: 16px 24px;
+      border-bottom: 1px solid #e7e4dc;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header a {
+      color: #18212b;
+      text-decoration: none;
+      margin-left: 16px;
+      font-size: 13px;
+    }
+
+    main {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 32px 20px;
+    }
+
+    .hero {
+      display: flex;
+      gap: 32px;
+      align-items: center;
+      margin-bottom: 28px;
+    }
+    .hero h1 {
+      font-size: 48px;
+      line-height: 1;
+      margin: 0 0 16px;
+    }
+    .hero h1 span {
+      font-family: Georgia, serif;
+      font-style: italic;
+      color: #6f8abf;
+    }
+    .hero img {
+      width: 340px;
+      height: 280px;
+      object-fit: cover;
+      border-radius: 20px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 10px 18px;
+      background: #18212b;
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 24px;
+      font-size: 13px;
+    }
+
+    .break-banner {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      background: #ffffff;
+      border: 1px solid #e7e4dc;
+      border-radius: 16px;
+      padding: 12px 16px;
+      margin-bottom: 24px;
+    }
+    .break-banner img {
+      width: 190px;
+      height: auto;
+      border-radius: 10px;
+      display: block;
+      flex-shrink: 0;
+    }
+    .break-banner p {
+      margin: 0;
+      font-size: 14px;
+      color: #596574;
+    }
+
+    .card {
+      background: #ffffff;
+      border: 1px solid #e7e4dc;
+      border-radius: 20px;
+      padding: 24px;
+      margin-bottom: 24px;
+      display: flex;
+      flex-direction: row-reverse;
+      gap: 24px;
+      align-items: center;
+    }
+
+    .visual {
+      width: 280px;
+      min-height: 220px;
+      background: #18212b;
+      border-radius: 16px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-shrink: 0;
+      overflow: hidden;
+    }
+    .visual.light {
+      background: #ffffff;
+      border: 1px solid #e7e4dc;
+    }
+    .visual img {
+      width: 100%;
+      height: 220px;
+      object-fit: contain;
+      display: block;
+    }
+
+    .bubble {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      border: 3px solid #ffffff;
+      background: #5cc8e5;
+      cursor: pointer;
+    }
+
+    .gallery {
+      display: flex;
+      gap: 20px;
+      margin-bottom: 24px;
+    }
+    .gallery figure {
+      flex: 1;
+      margin: 0;
+      background: #ffffff;
+      border: 1px solid #e7e4dc;
+      border-radius: 20px;
+      padding: 16px;
+    }
+    .gallery img {
+      width: 100%;
+      height: 260px;
+      object-fit: contain;
+      background: #0d1117;
+      border-radius: 12px;
+      display: block;
+    }
+    .gallery img.white-bg {
+      background: #ffffff;
+    }
+    .gallery figcaption {
+      margin-top: 10px;
+      font-size: 13px;
+      color: #596574;
+    }
+
+    .fact {
+      border-left: 3px solid #e8bf72;
+      padding-left: 12px;
+      margin-top: 12px;
+      color: #596574;
+      font-size: 13px;
+    }
+
+    input[type="range"] {
+      width: 100%;
+      margin-top: 8px;
+    }
+
+    .presets {
+      margin-top: 10px;
+    }
+    .presets button {
+      background: #f7f6f1;
+      color: #18212b;
+      border: 1px solid #d5d1c7;
+      border-radius: 16px;
+      padding: 6px 10px;
+      margin: 4px 4px 0 0;
+      cursor: pointer;
+    }
+
+    footer {
+      background: #202b3b;
+      color: #f7f6f1;
+      padding: 28px 24px;
+      text-align: center;
+      font-size: 13px;
+    }
+
+    @media (max-width: 700px) {
+      .hero, .card, .gallery, .break-banner {
+        flex-direction: column;
+      }
+      .hero img, .visual {
+        width: 100%;
+      }
+      footer {
+        overflow-wrap: anywhere;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="#experiments">EXPERIMENTS</a>
+      <a href="#footer">ABOUT</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <h1>WHY ARE<br />BUBBLES<br /><span>COLORFUL?</span></h1>
+        <p>
+          Soap water is clear, so why does a bubble look like a changing rainbow every second?
+        </p>
+        <a class="btn" href="#experiments">EXPLORE THE EXPERIMENTS</a>
+      </div>
+      <img src="Bubble.gif" alt="Soap bubbles floating" />
+    </section>
+
+    <div class="break-banner">
+      <img src="squidward.gif" alt="Squidward blowing a soap bubble" />
+      <p>
+        <strong>Technique matters,physics does the rest.</strong> No matter how hard Squidward blows, the rainbow colors come from light reflecting inside a super thin film.
+      </p>
+    </div>
+
+    <section id="experiments">
+      <article class="card">
+        <div class="visual light">
+          <img src="sandwich.jfif" alt="Surfactant molecules lining a thin liquid film" />
+        </div>
+        <div>
+          <h2>What is a bubble?</h2>
+          <p>
+            You might think water alone is enough to make a bubble, but actually it isn't. Pure water doesn't have surfactants to keep the bubble stable, so the water film gets thinner until it breaks.
+          </p>
+          <p>
+            When air blows into soap and water, the liquid stretches into a bubble. The surfactant molecules arrange themselves in two layers, with a thin layer of water in between. The hydrophobic tails point towards the air, while the hydrophilic heads face the water. This also helps lower surface tension and slows down evaporation.
+          </p>
+          <p>
+            But the interesting part is what happens when one spot gets too thin. The surface tension in that area becomes higher, which pulls water and soap back towards it. This helps the thin spot recover instead of breaking right away. This is called the <strong>Marangoni effect</strong>.
+          </p>
+    
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="visual light">
+          <img src="Waves.png" alt="Waves reflected from top and bottom of soap film interfering" />
+        </div>
+        <div>
+          <h2>Where do the colors come from?</h2>
+          <p>
+            Soap bubbles don't actually have any colors or pigments in them. The colors we see come from white light reflecting off the thin soap film.
+          </p>
+          <p>
+          When light hits the bubble, some of it reflects off the outer surface (Wave 1), while the rest passes through the film and reflects off the inner surface (Wave 2). Since the film is denser than air (n ≈ 1.33), the two waves behave differently when they reflect.
+          </p>
+          <p>
+            Wave 1 flips by 180° when it reflects off the outer surface, but Wave 2 doesn't flip when it reflects off the inner surface. This creates a phase difference between them.
+          </p>
+          <p> When the two waves meet again, some wavelengths reinforce each other. This is called <strong>constructive interference</strong>, and it makes certain colors brighter. Other wavelengths cancel each other out through <strong>destructive interference</strong>, which is why we don't see all the colors equally.
+</p>
+          <p> The colors change depending on how thick the soap film is, which is why bubbles can show different colors in different spots.
+
+</p>
+<h2>When viewed straight on:</h2>
+<p> Bright: 2nd = (m − ½)λ
+
+Dark: 2nd = mλ</p>
+          <div class="fact">
+            (where n ≈ 1.33, d is the film thickness, and m is an integer.)
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="visual">
+          <div id="liveBubble" class="bubble"></div>
+        </div>
+        <div>
+          <h2>Why do the colors change?</h2>
+          <p>
+         The soap film doesn't stay the same thickness everywhere. Gravity pulls the water down, while evaporation slowly dries it out. This makes the film thicker at the bottom and thinner at the top. As the air moves around the bubble, different areas keep changing thickness, so the colors change too.
+          </p>
+          <p>
+            As the top gets thinner, different colors start disappearing:
+          Around<strong>250 nm</strong> red light is canceled, leaving cyan
+          Around<strong>200 nm</strong> green is canceled, leaving magenta.
+          Around<strong>150 nm</strong> violet-blue is canceled, leaving yellow.
+          When the film gets between <strong>120 nm and 30 nm</strong> it becomes too thin to cancel visible wavelengths, so most of the colors reflect together and the film starts looking silvery white.
+          </p>
+          <p>
+          But what happens when it gets even thinner? The distance light travels inside the film becomes very small, so the two reflected waves almost cancel each other out. For example, a film only <strong>10 nm</strong> thick reflects about <strong>0.19%</strong> of green light (550 nm) when viewed straight on. That's why the film starts looking black, especially against a dark background.
+          </p>
+        <p>
+          At this point, the bubble is forming what's called a common black film (below about 30 nm). If it gets even thinner, it can become a Newton black film (around 5 nm), where only two surfactant layers remain, held apart by short-range hydration forces. This is usually the last stage before the bubble pops.
+        </p>
+
+          <label for="slider">Film thickness: <strong id="nmText">250</strong> nm</label>
+          <input id="slider" type="range" min="0" max="300" value="250" />
+
+          <div class="presets">
+            <button type="button" onclick="setThickness(250)">Cyan 250</button>
+            <button type="button" onclick="setThickness(200)">Magenta 200</button>
+            <button type="button" onclick="setThickness(150)">Yellow 150</button>
+            <button type="button" onclick="setThickness(80)">Silvery 80</button>
+            <button type="button" onclick="setThickness(5)">Black 5</button>
+          </div>
+          <small>Colors are simplified.</small>
+          <div id="liveFact" class="fact"></div>
+
+          <!-- NEW: games -->
+          <div class="presets">
+            <button type="button" id="blow">Blow</button>
+            <button type="button" id="again">New bubble</button>
+          </div>
+          <p>Tap the bubble to pop it!</p>
+          <p>Game: make the bubble <strong id="target">yellow</strong>. Score: <strong id="score">0</strong></p>
+          <div class="presets">
+            <button type="button" id="check">Check my color</button>
+          </div>
+          <p id="result"></p>
+        </div>
+      </article>
+
+      <div class="gallery">
+        <figure>
+          <img src="black-film.jpg" alt="Real soap film turning black at the top above silvery white and rainbow bands" />
+          <figcaption>Real soap film draining downward: the thinnest top section turns black above the silvery white and color bands.</figcaption>
+        </figure>
+        <figure>
+          <img class="white-bg" src="colours.jfif" alt="Reflected soap bubble color and RGB curves from 0 to 1000 nm" />
+          <figcaption>Reflected colors and RGB wave intensities for a soap film (n = 1.33) from 0 to 1000 nm.</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer id="footer">
+  <strong>Resources</strong><br />
+  <a href="https://openstax.org/books/university-physics-volume-3/pages/3-4-interference-in-thin-films">OpenStax</a> ·
+  <a href="https://annex.exploratorium.edu/ronh/bubbles/bubble_colors.html">Exploratorium</a> ·
+  <a href="https://edu.rsc.org/feature/why-are-there-colours-in-soap-bubbles/3007551.article">RSC Education</a> ·
+  <a href="https://global.canon/en/technology/s_labo/light/001/04.html">Canon</a>
+</footer>
+
+  <script>
+    const slider = document.getElementById("slider");
+    const nmText = document.getElementById("nmText");
+    const bubble = document.getElementById("liveBubble");
+    const fact = document.getElementById("liveFact");
+
+    function updateBubble() {
+      const d = Number(slider.value);
+      nmText.textContent = d;
+      bubble.style.opacity = "1";
+
+      if (d <= 4) {
+        bubble.style.opacity = "0";
+        fact.textContent = "Popped: the film is now thinner than a typical Newton black film (~5 nm), so it breaks in this simulation.";
+      } else if (d < 30) {
+        bubble.style.background = "#11161d";
+        fact.textContent = "Black film: 2nd is near zero, so Wave 1's 180° flip cancels red, green, and blue together (about 0.19% reflection at 10 nm for 550 nm light).";
+      } else if (d < 120) {
+        bubble.style.background = "#e6edf3";
+        fact.textContent = "Silvery white (30–120 nm): too thin to fully cancel any single visible color, so visible wavelengths reflect together.";
+      } else if (d < 175) {
+        bubble.style.background = "#f4d35e";
+        fact.textContent = "Yellow (~150 nm): violet-blue light cancels out by destructive interference, leaving red and green.";
+      } else if (d < 225) {
+        bubble.style.background = "#e06c9f";
+        fact.textContent = "Magenta (~200 nm): green light cancels out by destructive interference, leaving red and blue.";
+      } else {
+        bubble.style.background = "#5cc8e5";
+        fact.textContent = "Cyan (~250 nm): red light cancels out by destructive interference, leaving green and blue.";
+      }
+    }
+
+    function setThickness(value) {
+      slider.value = value;
+      updateBubble();
+    }
+
+    slider.addEventListener("input", updateBubble);
+    updateBubble();
+
+    document.getElementById("blow").onclick = function () {
+      let d = Number(slider.value) - 30;
+      if (d < 0) {
+        d = 0;
+      }
+      setThickness(d);
+    };
+
+    bubble.onclick = function () {
+      setThickness(0);
+      fact.textContent = "Pop! You touched it.";
+    };
+    document.getElementById("again").onclick = function () {
+      setThickness(250);
+    };
+
+    let target = "yellow";
+    let score = 0;
+
+    document.getElementById("check").onclick = function () {
+      const d = Number(slider.value);
+      let color = "other";
+      if (d >= 120 && d < 175) {
+        color = "yellow";
+      } else if (d >= 175 && d < 225) {
+        color = "magenta";
+      } else if (d >= 225) {
+        color = "cyan";
+      }
+
+      const result = document.getElementById("result");
+      if (color === target) {
+        score = score + 1;
+        result.textContent = "Correct!";
+        if (target === "yellow") {
+          target = "magenta";
+        } else if (target === "magenta") {
+          target = "cyan";
+        } else {
+          target = "yellow";
+        }
+      } else {
+        result.textContent = "Not yet, try again.";
+      }
+      document.getElementById("target").textContent = target;
+      document.getElementById("score").textContent = score;
+    };
+  </script>
+</body>
+</html>
